@@ -1,0 +1,1921 @@
+DEBUG - 2026-02-25 03:23:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 03:23:56 --> CSRF token verified.
+DEBUG - 2026-02-25 03:23:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:23:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:24:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:26:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:28:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:28:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:28:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:28:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:28:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:29:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:29:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:29:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:31:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:31:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:39:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:40:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:41:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:41:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 03:44:12 --> CSRF token verified.
+DEBUG - 2026-02-25 03:44:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:44:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:44:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 03:44:24 --> CSRF token verified.
+DEBUG - 2026-02-25 03:44:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:44:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:46:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:47:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:48:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:50:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:51:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 03:59:14 --> CSRF token verified.
+DEBUG - 2026-02-25 03:59:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 03:59:27 --> CSRF token verified.
+DEBUG - 2026-02-25 03:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 03:59:38 --> CSRF token verified.
+DEBUG - 2026-02-25 03:59:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 03:59:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:00:07 --> CSRF token verified.
+DEBUG - 2026-02-25 04:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:00:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:00:25 --> CSRF token verified.
+DEBUG - 2026-02-25 04:00:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:00:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:00:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:00:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:00:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:00:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:02:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:14:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:14:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:14:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:14:25 --> CSRF token verified.
+DEBUG - 2026-02-25 04:14:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-25 04:14:25 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert(Array)
+#8 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+#9 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+#10 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\rewrite.php(44): require_once('C:\\Users\\Lab Ko...')
+#15 {main}
+CRITICAL - 2026-02-25 04:14:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: peminjaman/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:14:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (1, \'1\', \'Baik\', \'2026-02-25 04:14:25\', \'2026-02-25 04:14:25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (1, \'1\', \'Baik\', \'2026-02-25 04:14:25\', \'2026-02-25 04:14:25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:14:25 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (1, \'1\', \'Baik\', \'2026-02-25 04:14:25\', \'2026-02-25 04:14:25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (1, \'1\', \'Baik\', \'2026-02-25 04:14:25\', \'2026-02-25 04:14:25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (1, \'1\', \'Baik\', \'2026-02-25 04:14:25\', \'2026-02-25 04:14:25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+INFO - 2026-02-25 04:15:58 --> CSRF token verified.
+DEBUG - 2026-02-25 04:15:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-25 04:15:58 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert(Array)
+#8 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+#9 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+#10 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\rewrite.php(44): require_once('C:\\Users\\Lab Ko...')
+#15 {main}
+CRITICAL - 2026-02-25 04:15:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: peminjaman/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:15:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (2, \'1\', \'Baik\', \'2026-02-25 04:15:58\', \'2026-02-25 04:15:58\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (2, \'1\', \'Baik\', \'2026-02-25 04:15:58\', \'2026-02-25 04:15:58\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:15:58 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (2, \'1\', \'Baik\', \'2026-02-25 04:15:58\', \'2026-02-25 04:15:58\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (2, \'1\', \'Baik\', \'2026-02-25 04:15:58\', \'2026-02-25 04:15:58\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (2, \'1\', \'Baik\', \'2026-02-25 04:15:58\', \'2026-02-25 04:15:58\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+INFO - 2026-02-25 04:16:02 --> CSRF token verified.
+DEBUG - 2026-02-25 04:16:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-25 04:16:02 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert(Array)
+#8 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+#9 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+#10 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\rewrite.php(44): require_once('C:\\Users\\Lab Ko...')
+#15 {main}
+CRITICAL - 2026-02-25 04:16:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: peminjaman/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:16:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (3, \'1\', \'Baik\', \'2026-02-25 04:16:02\', \'2026-02-25 04:16:02\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (3, \'1\', \'Baik\', \'2026-02-25 04:16:02\', \'2026-02-25 04:16:02\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:16:02 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (3, \'1\', \'Baik\', \'2026-02-25 04:16:02\', \'2026-02-25 04:16:02\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (3, \'1\', \'Baik\', \'2026-02-25 04:16:02\', \'2026-02-25 04:16:02\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (3, \'1\', \'Baik\', \'2026-02-25 04:16:02\', \'2026-02-25 04:16:02\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_peminjaman` (`id_peminjaman`, `id_alat`, `kondisi_saat_pinjam`, `created_at`, `updated_at`) VALUES (:id_peminjaman:, :id_alat:, :kondisi_saat_pinjam:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Peminjaman.php(66): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+INFO - 2026-02-25 04:16:51 --> CSRF token verified.
+DEBUG - 2026-02-25 04:16:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:16:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:16:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:16:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:17:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:17:04 --> ErrorException: Undefined variable $booking
+[Method: GET, Route: peminjaman/detail/3]
+in APPPATH\Views\peminjaman\detail.php on line 25.
+ 1 APPPATH\Views\peminjaman\detail.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $booking', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\peminjaman\\detail.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\peminjaman\\detail.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('peminjaman/detail', [], true)
+ 5 APPPATH\Controllers\Peminjaman.php(150): view('peminjaman/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->detail('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:18:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:18:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:18:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:20:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:20:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:20:17 --> CSRF token verified.
+DEBUG - 2026-02-25 04:20:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:20:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:20:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:20:21 --> ErrorException: Undefined array key "kode_alat"
+[Method: GET, Route: peminjaman/detail/5]
+in APPPATH\Views\peminjaman\detail.php on line 116.
+ 1 APPPATH\Views\peminjaman\detail.php(116): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "kode_alat"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\peminjaman\\detail.php', 116)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\peminjaman\\detail.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('peminjaman/detail', [], true)
+ 5 APPPATH\Controllers\Peminjaman.php(150): view('peminjaman/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->detail('5')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:21:38 --> CSRF token verified.
+DEBUG - 2026-02-25 04:21:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:21:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:22:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:22:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:22:14 --> CSRF token verified.
+DEBUG - 2026-02-25 04:22:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:22:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:22:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:24:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:25:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:25:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:25:28 --> CSRF token verified.
+DEBUG - 2026-02-25 04:25:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:25:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:25:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:27:52 --> CSRF token verified.
+DEBUG - 2026-02-25 04:27:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:27:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:28:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:28:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:30:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:30:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:30:29 --> CSRF token verified.
+DEBUG - 2026-02-25 04:30:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:30:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:30:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:30:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:30:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:31:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:31:21 --> CSRF token verified.
+DEBUG - 2026-02-25 04:31:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:31:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:31:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:31:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:34:24 --> ErrorException: Undefined variable $role
+[Method: GET, Route: peminjaman]
+in APPPATH\Views\peminjaman\table.php on line 101.
+ 1 APPPATH\Views\peminjaman\table.php(101): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $role', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\peminjaman\\table.php', 101)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\peminjaman\\table.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('peminjaman/table', [], true)
+ 5 APPPATH\Controllers\Peminjaman.php(30): view('peminjaman/table', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Peminjaman->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Peminjaman))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:35:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:37:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:37:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:37:42 --> CSRF token verified.
+DEBUG - 2026-02-25 04:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:37:42 --> Error: Class "App\Models\M_booking" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:38:25 --> Error: Class "App\Models\M_booking" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:39:08 --> Error: Class "App\Models\M_booking" not found
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:39:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:39:26 --> ErrorException: Undefined property: App\Controllers\Admin::$M_booking
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 25.
+ 1 APPPATH\Controllers\Admin.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin::$M_booking', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Controllers\\Admin.php', 25)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:39:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:39:35 --> ErrorException: Undefined variable $total_bookings
+[Method: GET, Route: admin]
+in APPPATH\Views\dashadmin.php on line 36.
+ 1 APPPATH\Views\dashadmin.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $total_bookings', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\dashadmin.php', 36)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\dashadmin.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('dashadmin', [], true)
+ 5 APPPATH\Controllers\Admin.php(36): view('dashadmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:40:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:40:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:40:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:40:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:40:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:40:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:41:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:41:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:41:27 --> CSRF token verified.
+DEBUG - 2026-02-25 04:41:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:41:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:41:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:49:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:49:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-25 04:49:44 --> mysqli_sql_exception: Unknown column 'u.username' in 'field list' in C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pengemb...', 0)
+#1 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengemb...')
+#2 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengemb...')
+#3 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengemb...', Array, false)
+#4 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+#8 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+#9 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+#10 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\rewrite.php(44): require_once('C:\\Users\\Lab Ko...')
+#15 {main}
+CRITICAL - 2026-02-25 04:49:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.username' in 'field list'
+[Method: GET, Route: pengembalian]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:49:44 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:49:44 --> [Caused by] mysqli_sql_exception: Unknown column 'u.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`username` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:51:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-25 04:51:09 --> mysqli_sql_exception: Unknown column 'u.nama_user' in 'field list' in C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pengemb...', 0)
+#1 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengemb...')
+#2 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengemb...')
+#3 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengemb...', Array, false)
+#4 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+#8 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+#9 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+#10 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\rewrite.php(44): require_once('C:\\Users\\Lab Ko...')
+#15 {main}
+CRITICAL - 2026-02-25 04:51:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.nama_user' in 'field list'
+[Method: GET, Route: pengembalian]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:51:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.nama_user' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:51:09 --> [Caused by] mysqli_sql_exception: Unknown column 'u.nama_user' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:51:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-25 04:51:30 --> mysqli_sql_exception: Unknown column 'u.nama_user' in 'field list' in C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pengemb...', 0)
+#1 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengemb...')
+#2 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengemb...')
+#3 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengemb...', Array, false)
+#4 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\app\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+#8 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+#9 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+#10 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Lab Komputer SPH\Downloads\pelayanan-posyandu-main\system\rewrite.php(44): require_once('C:\\Users\\Lab Ko...')
+#15 {main}
+CRITICAL - 2026-02-25 04:51:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.nama_user' in 'field list'
+[Method: GET, Route: pengembalian]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:51:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'u.nama_user' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 04:51:30 --> [Caused by] mysqli_sql_exception: Unknown column 'u.nama_user' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pengembalian`.*, `peminjaman`.`kode_peminjaman`, `peminjaman`.`id_user` as `peminjam_id`, `u`.`nama_user` as `petugas`
+FROM `pengembalian`
+JOIN `peminjaman` ON `pengembalian`.`id_peminjaman` = `peminjaman`.`id_peminjaman`
+LEFT JOIN `users` `u` ON `pengembalian`.`diterima_oleh` = `u`.`id_user`
+ORDER BY `pengembalian`.`id_pengembalian` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_pengembalian.php(31): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Pengembalian.php(27): App\Models\M_pengembalian->getPengembalianWithPeminjaman()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:51:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:51:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:51:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:51:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:52:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:52:00 --> ErrorException: Undefined array key "nama_user"
+[Method: GET, Route: pengembalian/tambah]
+in APPPATH\Views\pengembalian\tambah.php on line 17.
+ 1 APPPATH\Views\pengembalian\tambah.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_user"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php', 17)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pengembalian/tambah', [], true)
+ 5 APPPATH\Controllers\Pengembalian.php(47): view('pengembalian/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:52:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:52:12 --> ErrorException: Undefined array key "nama"
+[Method: GET, Route: pengembalian/tambah]
+in APPPATH\Views\pengembalian\tambah.php on line 17.
+ 1 APPPATH\Views\pengembalian\tambah.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php', 17)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pengembalian/tambah', [], true)
+ 5 APPPATH\Controllers\Pengembalian.php(47): view('pengembalian/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:52:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:52:43 --> ErrorException: Undefined array key "petugas"
+[Method: GET, Route: pengembalian/tambah]
+in APPPATH\Views\pengembalian\tambah.php on line 17.
+ 1 APPPATH\Views\pengembalian\tambah.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "petugas"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php', 17)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pengembalian/tambah', [], true)
+ 5 APPPATH\Controllers\Pengembalian.php(47): view('pengembalian/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:54:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:54:25 --> ErrorException: Undefined array key "nama_user"
+[Method: GET, Route: pengembalian/tambah]
+in APPPATH\Views\pengembalian\tambah.php on line 17.
+ 1 APPPATH\Views\pengembalian\tambah.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_user"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php', 17)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pengembalian/tambah', [], true)
+ 5 APPPATH\Controllers\Pengembalian.php(47): view('pengembalian/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:55:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:55:54 --> ErrorException: Undefined array key "nama_user"
+[Method: GET, Route: pengembalian/tambah]
+in APPPATH\Views\pengembalian\tambah.php on line 17.
+ 1 APPPATH\Views\pengembalian\tambah.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_user"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php', 17)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pengembalian/tambah', [], true)
+ 5 APPPATH\Controllers\Pengembalian.php(47): view('pengembalian/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:56:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 04:56:17 --> ErrorException: Undefined array key "nama_user"
+[Method: GET, Route: pengembalian/tambah]
+in APPPATH\Views\pengembalian\tambah.php on line 18.
+ 1 APPPATH\Views\pengembalian\tambah.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_user"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php', 18)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pengembalian/tambah', [], true)
+ 5 APPPATH\Controllers\Pengembalian.php(47): view('pengembalian/tambah', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 04:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 04:59:10 --> CSRF token verified.
+DEBUG - 2026-02-25 04:59:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:59:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 04:59:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 05:00:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 05:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 05:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 05:00:20 --> ErrorException: Undefined array key "nama_user"
+[Method: GET, Route: pengembalian/edit/1]
+in APPPATH\Views\pengembalian\edit.php on line 18.
+ 1 APPPATH\Views\pengembalian\edit.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_user"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\edit.php', 18)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\pengembalian\\edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pengembalian/edit', [], true)
+ 5 APPPATH\Controllers\Pengembalian.php(94): view('pengembalian/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengembalian->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengembalian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 05:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 05:02:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 05:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:03:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:04:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 06:04:56 --> CSRF token verified.
+DEBUG - 2026-02-25 06:04:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:04:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:05:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:11:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:11:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:11:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 06:11:37 --> CSRF token verified.
+DEBUG - 2026-02-25 06:11:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:11:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:12:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:15:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:21:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:21:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:25:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:25:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:27:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:27:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:35:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:35:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:48:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:48:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:48:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:48:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 06:48:32 --> Error: Class "Dompdf\Dompdf" not found
+[Method: GET, Route: laporan/peminjaman/pdf]
+in APPPATH\Controllers\Laporan.php on line 92.
+ 1 APPPATH\Controllers\Laporan.php(42): App\Controllers\Laporan->exportPeminjamanPDF([...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->peminjaman('pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 06:50:28 --> Error: Class "Dompdf\Dompdf" not found
+[Method: GET, Route: laporan/peminjaman/pdf]
+in APPPATH\Controllers\Laporan.php on line 92.
+ 1 APPPATH\Controllers\Laporan.php(42): App\Controllers\Laporan->exportPeminjamanPDF([...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->peminjaman('pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 06:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 06:50:46 --> CSRF token verified.
+DEBUG - 2026-02-25 06:50:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:50:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:50:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 06:50:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 06:50:59 --> Error: Class "Dompdf\Dompdf" not found
+[Method: GET, Route: laporan/peminjaman/pdf]
+in APPPATH\Controllers\Laporan.php on line 92.
+ 1 APPPATH\Controllers\Laporan.php(42): App\Controllers\Laporan->exportPeminjamanPDF([...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->peminjaman('pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 06:52:04 --> Error: Class "Dompdf\Dompdf" not found
+[Method: GET, Route: laporan/peminjaman/pdf]
+in APPPATH\Controllers\Laporan.php on line 92.
+ 1 APPPATH\Controllers\Laporan.php(42): App\Controllers\Laporan->exportPeminjamanPDF([...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->peminjaman('pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 06:57:57 --> Error: Class "Dompdf\Dompdf" not found
+[Method: GET, Route: laporan/peminjaman/pdf]
+in APPPATH\Controllers\Laporan.php on line 92.
+ 1 APPPATH\Controllers\Laporan.php(42): App\Controllers\Laporan->exportPeminjamanPDF([...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->peminjaman('pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 06:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 06:58:03 --> Error: Class "Dompdf\Dompdf" not found
+[Method: GET, Route: laporan/pengembalian/pdf]
+in APPPATH\Controllers\Laporan.php on line 162.
+ 1 APPPATH\Controllers\Laporan.php(108): App\Controllers\Laporan->exportPengembalianPDF([...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->pengembalian('pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 07:02:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:03:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:05:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:05:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:06:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 07:06:07 --> ErrorException: Undefined array key "denda"
+[Method: GET, Route: laporan/pengembalian/pdf]
+in APPPATH\Views\laporan\pengembalian_pdf.php on line 30.
+ 1 APPPATH\Views\laporan\pengembalian_pdf.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "denda"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\laporan\\pengembalian_pdf.php', 30)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Views\\laporan\\pengembalian_pdf.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('laporan/pengembalian_pdf', [], true)
+ 5 APPPATH\Controllers\Laporan.php(163): view('laporan/pengembalian_pdf', [...])
+ 6 APPPATH\Controllers\Laporan.php(108): App\Controllers\Laporan->exportPengembalianPDF([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->pengembalian('pdf')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 07:08:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 07:09:26 --> Error: Class "PhpOffice\PhpSpreadsheet\Spreadsheet" not found
+[Method: GET, Route: laporan/peminjaman/excel]
+in APPPATH\Controllers\Laporan.php on line 58.
+ 1 APPPATH\Controllers\Laporan.php(40): App\Controllers\Laporan->exportPeminjamanExcel([...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->peminjaman('excel')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+CRITICAL - 2026-02-25 07:12:08 --> ErrorException: Undefined array key "denda"
+[Method: GET, Route: laporan/pengembalian/excel]
+in APPPATH\Controllers\Laporan.php on line 144.
+ 1 APPPATH\Controllers\Laporan.php(144): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "denda"', 'C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\app\\Controllers\\Laporan.php', 144)
+ 2 APPPATH\Controllers\Laporan.php(106): App\Controllers\Laporan->exportPengembalianExcel([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->pengembalian('excel')
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Lab Komputer SPH\\Downloads\\pelayanan-posyandu-main\\public\\index.php')
+DEBUG - 2026-02-25 07:13:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:14:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:14:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:15:48 --> CSRF token verified.
+DEBUG - 2026-02-25 07:15:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:15:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:15:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:15:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:16:32 --> CSRF token verified.
+DEBUG - 2026-02-25 07:16:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:16:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:16:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:16:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:18:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:18:43 --> CSRF token verified.
+DEBUG - 2026-02-25 07:18:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:18:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:18:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:19:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:19:34 --> CSRF token verified.
+DEBUG - 2026-02-25 07:19:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:19:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:19:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:19:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:19:56 --> CSRF token verified.
+DEBUG - 2026-02-25 07:19:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:19:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:23:07 --> CSRF token verified.
+DEBUG - 2026-02-25 07:23:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:23:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:23:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:24:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:24:58 --> CSRF token verified.
+DEBUG - 2026-02-25 07:24:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:25:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:25:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:25:25 --> CSRF token verified.
+DEBUG - 2026-02-25 07:25:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:26:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:26:16 --> CSRF token verified.
+DEBUG - 2026-02-25 07:26:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:26:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:26:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:27:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:27:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 07:28:09 --> CSRF token verified.
+DEBUG - 2026-02-25 07:28:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:44:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 07:46:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:16:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 15:18:18 --> CSRF token verified.
+DEBUG - 2026-02-25 15:18:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:18:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:18:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:18:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 15:18:37 --> CSRF token verified.
+DEBUG - 2026-02-25 15:18:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:31:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 15:31:09 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$M_alat
+[Method: GET, Route: masyarakat]
+in APPPATH\Controllers\Masyarakat.php on line 46.
+ 1 APPPATH\Controllers\Masyarakat.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$M_alat', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Masyarakat.php', 46)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 15:31:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:33:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:34:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:39:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:40:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:41:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:41:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:42:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:46:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:47:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:48:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:49:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:53:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:53:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 15:53:50 --> CSRF token verified.
+DEBUG - 2026-02-25 15:53:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:53:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 15:53:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:01:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:01:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:03:22 --> CSRF token verified.
+DEBUG - 2026-02-25 16:03:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:03:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:03:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:03:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:04:07 --> CSRF token verified.
+DEBUG - 2026-02-25 16:04:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:04:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:04:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:04:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:04:43 --> CSRF token verified.
+DEBUG - 2026-02-25 16:04:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:04:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:05:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:05:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:06:06 --> CSRF token verified.
+DEBUG - 2026-02-25 16:06:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:06:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:06:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:06:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:06:42 --> CSRF token verified.
+DEBUG - 2026-02-25 16:06:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:06:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:07:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:07:35 --> CSRF token verified.
+DEBUG - 2026-02-25 16:07:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:07:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:07:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:07:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:09:25 --> CSRF token verified.
+DEBUG - 2026-02-25 16:09:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:09:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:09:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:09:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:10:13 --> CSRF token verified.
+DEBUG - 2026-02-25 16:10:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:10:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:10:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:10:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:11:09 --> CSRF token verified.
+DEBUG - 2026-02-25 16:11:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:11:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:11:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:11:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:12:04 --> CSRF token verified.
+DEBUG - 2026-02-25 16:12:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:12:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:12:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:12:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:14:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:14:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 16:17:09 --> ErrorException: Undefined property: App\Controllers\Alat::$kategori
+[Method: GET, Route: alat/edit/2]
+in APPPATH\Controllers\Alat.php on line 89.
+ 1 APPPATH\Controllers\Alat.php(89): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Alat::$kategori', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Alat.php', 89)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Alat->edit('2')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Alat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+WARNING - 2026-02-25 16:17:41 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:17:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:17:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:17:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:17:54 --> CSRF token verified.
+WARNING - 2026-02-25 16:17:54 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:17:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:17:54 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:17:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:14 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:15 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:18:18 --> CSRF token verified.
+WARNING - 2026-02-25 16:18:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:23 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:18:27 --> CSRF token verified.
+WARNING - 2026-02-25 16:18:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:33 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:34 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:18:36 --> CSRF token verified.
+WARNING - 2026-02-25 16:18:36 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:37 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:43 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:18:46 --> CSRF token verified.
+WARNING - 2026-02-25 16:18:46 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:47 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:52 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:53 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:18:55 --> CSRF token verified.
+WARNING - 2026-02-25 16:18:55 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:18:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:18:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:18:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:19:00 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:19:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:19:14 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:19:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:19:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:19:23 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:19:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:19:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:19:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:19:44 --> CSRF token verified.
+DEBUG - 2026-02-25 16:19:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:19:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:20:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:21:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:23:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:33:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 16:33:10 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$alat
+[Method: GET, Route: masyarakat/pinjam/1]
+in APPPATH\Controllers\Masyarakat.php on line 85.
+ 1 APPPATH\Controllers\Masyarakat.php(85): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$alat', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Masyarakat.php', 85)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->pinjam('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:33:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:34:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:35:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:36:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:37:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:37:17 --> CSRF token verified.
+DEBUG - 2026-02-25 16:37:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 16:37:17 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$peminjaman
+[Method: POST, Route: masyarakat/simpan_pinjam]
+in APPPATH\Controllers\Masyarakat.php on line 114.
+ 1 APPPATH\Controllers\Masyarakat.php(114): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$peminjaman', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Masyarakat.php', 114)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->simpan_pinjam()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+INFO - 2026-02-25 16:37:40 --> CSRF token verified.
+DEBUG - 2026-02-25 16:37:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 16:37:40 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$peminjaman
+[Method: POST, Route: masyarakat/simpan_pinjam]
+in APPPATH\Controllers\Masyarakat.php on line 123.
+ 1 APPPATH\Controllers\Masyarakat.php(123): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$peminjaman', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Masyarakat.php', 123)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->simpan_pinjam()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+INFO - 2026-02-25 16:37:49 --> CSRF token verified.
+DEBUG - 2026-02-25 16:37:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 16:37:49 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$alat
+[Method: POST, Route: masyarakat/simpan_pinjam]
+in APPPATH\Controllers\Masyarakat.php on line 125.
+ 1 APPPATH\Controllers\Masyarakat.php(125): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$alat', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Masyarakat.php', 125)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->simpan_pinjam()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+INFO - 2026-02-25 16:38:05 --> CSRF token verified.
+DEBUG - 2026-02-25 16:38:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 16:38:05 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$detail
+[Method: POST, Route: masyarakat/simpan_pinjam]
+in APPPATH\Controllers\Masyarakat.php on line 127.
+ 1 APPPATH\Controllers\Masyarakat.php(127): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$detail', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Masyarakat.php', 127)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->simpan_pinjam()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+INFO - 2026-02-25 16:38:40 --> CSRF token verified.
+DEBUG - 2026-02-25 16:38:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:38:40 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detailpeminjaman is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+CRITICAL - 2026-02-25 16:38:40 --> ErrorException: Undefined property: App\Controllers\Masyarakat::$M_detail
+[Method: POST, Route: masyarakat/simpan_pinjam]
+in APPPATH\Controllers\Masyarakat.php on line 129.
+ 1 APPPATH\Controllers\Masyarakat.php(129): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Masyarakat::$M_detail', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Masyarakat.php', 129)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Masyarakat->simpan_pinjam()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Masyarakat))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+INFO - 2026-02-25 16:38:48 --> CSRF token verified.
+DEBUG - 2026-02-25 16:38:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:38:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:38:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:38:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:39:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:39:17 --> CSRF token verified.
+DEBUG - 2026-02-25 16:39:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:39:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:40:14 --> CSRF token verified.
+DEBUG - 2026-02-25 16:40:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:40:48 --> CSRF token verified.
+DEBUG - 2026-02-25 16:40:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:40:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:40:50 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:40:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:41:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:41:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:41:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:41:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:42:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:42:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:42:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:42:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:42:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:42:46 --> CSRF token verified.
+DEBUG - 2026-02-25 16:42:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:42:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:42:46 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:42:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:42:53 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+INFO - 2026-02-25 16:43:01 --> CSRF token verified.
+DEBUG - 2026-02-25 16:43:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:43:01 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:43:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:43:01 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:48:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:48:49 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:51:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:51:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:51:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:51:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:51:43 --> CSRF token verified.
+DEBUG - 2026-02-25 16:51:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:51:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:51:45 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:51:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:51:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:51:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:51:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:51:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:51:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:52:07 --> CSRF token verified.
+DEBUG - 2026-02-25 16:52:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:52:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:52:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:54:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:54:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:54:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:55:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:55:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:55:26 --> CSRF token verified.
+DEBUG - 2026-02-25 16:55:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:55:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:55:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:56:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 16:56:10 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 16:56:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:56:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:56:28 --> CSRF token verified.
+DEBUG - 2026-02-25 16:56:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:56:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:56:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:56:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:57:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:57:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 16:57:27 --> CSRF token verified.
+DEBUG - 2026-02-25 16:57:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:57:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 16:57:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:01:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:02:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:02:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 17:02:49 --> CSRF token verified.
+DEBUG - 2026-02-25 17:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:02:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 17:02:50 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:03:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:03:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 17:03:23 --> CSRF token verified.
+DEBUG - 2026-02-25 17:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:03:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 17:03:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:03:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:03:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:03:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 17:03:43 --> CSRF token verified.
+DEBUG - 2026-02-25 17:03:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:03:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 17:03:45 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:03:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:03:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 17:07:33 --> CSRF token verified.
+DEBUG - 2026-02-25 17:07:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 17:07:37 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:07:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 17:07:45 --> CSRF token verified.
+DEBUG - 2026-02-25 17:07:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 17:07:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:07:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 17:07:58 --> CSRF token verified.
+DEBUG - 2026-02-25 17:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 17:08:00 --> [DEPRECATED] Creation of dynamic property App\Controllers\Alat::$kategori is deprecated in APPPATH\Controllers\Alat.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Alat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:08:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:08:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:08:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:08:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:08:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:10:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:12:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:12:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:14:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:14:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:15:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:15:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:18:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 17:18:11 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "laporan/index.php"
+[Method: GET, Route: laporan]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('laporan/index.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('laporan/index', [], true)
+ 3 APPPATH\Controllers\Laporan.php(31): view('laporan/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Laporan->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:18:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:19:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 17:19:24 --> ErrorException: Undefined property: App\Controllers\Admin::$M_alat
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 27.
+ 1 APPPATH\Controllers\Admin.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin::$M_alat', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Admin.php', 27)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:20:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-02-25 17:20:14 --> ErrorException: Undefined property: App\Controllers\Admin::$M_alat
+[Method: GET, Route: admin]
+in APPPATH\Controllers\Admin.php on line 33.
+ 1 APPPATH\Controllers\Admin.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin::$M_alat', 'C:\\Users\\User\\Downloads\\peminjaman\\app\\Controllers\\Admin.php', 33)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 17:20:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:21:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:21:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-25 17:21:50 --> CSRF token verified.
+DEBUG - 2026-02-25 17:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 17:21:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 17:21:51 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 18:04:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 18:04:23 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 18:05:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-02-25 18:05:13 --> [DEPRECATED] Creation of dynamic property App\Controllers\Masyarakat::$M_detail is deprecated in APPPATH\Controllers\Masyarakat.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Masyarakat->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\User\\Downloads\\peminjaman\\public\\index.php')
+DEBUG - 2026-02-25 18:05:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-02-25 18:05:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
